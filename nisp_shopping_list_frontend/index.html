@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista zakupów</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Lista zakupów</h1>
+        <div class="form-group">
+            <input type="text" id="productName" placeholder="Nazwa produktu" required>
+            <input type="number" id="productQty" placeholder="Ilość" required min="1">
+            <button onclick="addItem()">Dodaj</button>
+        </div>
+        <ul id="shoppingList">
+            <!-- Miejsce do docelowego renderowania wpisów przez JavaScript -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
